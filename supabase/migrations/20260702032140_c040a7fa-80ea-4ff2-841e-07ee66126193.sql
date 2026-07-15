@@ -1,0 +1,1 @@
+ALTER TABLE public.clinical_history ADD COLUMN IF NOT EXISTS canva_url text;
